@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ds8db1t8ttbn6"]
+
+[ext_resource type="Script" uid="uid://dollymyq67khx" path="res://shrek.gd" id="1_vmtck"]
+[ext_resource type="Texture2D" uid="uid://b5stpa6cg5ro1" path="res://icon.svg" id="2_lx81m"]
+[ext_resource type="Texture2D" uid="uid://bbu1tbsowdw6x" path="res://bw.svg" id="3_g10qq"]
+
+[node name="shrek" type="Node2D" unique_id=829350010]
+script = ExtResource("1_vmtck")
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=1379404032]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=820080172]
+unique_name_in_owner = true
+
+[node name="Camera2D" type="Camera2D" parent="SubViewportContainer/SubViewport" unique_id=1908634113]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1336656011]
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer" unique_id=280983202]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.5058824)
+texture = ExtResource("2_lx81m")
+
+[node name="Bw" type="Sprite2D" parent="." unique_id=1201307984]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.5529412)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_g10qq")
